@@ -9,10 +9,13 @@ import UIKit
 
 class ViewController: UIViewController, UICollectionViewDataSource {
 
+    @IBOutlet weak var collectionView: UICollectionView!
+
     override func viewDidLoad() {
         super.viewDidLoad()
         // Do any additional setup after loading the view.
         title = "My Faviourite App"
+        collectionView.dataSource = self
     }
     let Apps: [(String, String)] = [
         ("Calculator", "calculator.fill"),

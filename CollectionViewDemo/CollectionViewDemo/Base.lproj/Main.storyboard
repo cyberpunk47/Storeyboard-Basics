@@ -20,7 +20,7 @@
                             <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="w5E-W2-nGe">
                                 <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                                 <color key="backgroundColor" systemColor="systemBackgroundColor"/>
-                                <collectionViewFlowLayout key="collectionViewLayout" automaticEstimatedItemSize="YES" minimumLineSpacing="16" minimumInteritemSpacing="16" id="poe-u2-wyb">
+                                <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="16" minimumInteritemSpacing="16" id="poe-u2-wyb">
                                     <size key="itemSize" width="165" height="150"/>
                                     <size key="headerReferenceSize" width="0.0" height="0.0"/>
                                     <size key="footerReferenceSize" width="0.0" height="0.0"/>
@@ -30,7 +30,7 @@
                                     <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="AppCell" id="4fy-12-Q6W" customClass="AppCollectionViewCell" customModule="CollectionViewDemo" customModuleProvider="target">
                                         <rect key="frame" x="16" y="16" width="165" height="150"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                        <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="C42-GK-lvu" customClass="AppCollectionViewCell" customModule="CollectionViewDemo" customModuleProvider="target">
+                                        <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="C42-GK-lvu">
                                             <rect key="frame" x="0.0" y="0.0" width="165" height="150"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
@@ -41,9 +41,8 @@
                                                         <constraint firstAttribute="height" constant="70" id="yfr-Sf-cSP"/>
                                                     </constraints>
                                                 </imageView>
-                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nYJ-Qn-vVW">
-                                                    <rect key="frame" x="61" y="94" width="42" height="21"/>
-                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nYJ-Qn-vVW">
+                                                    <rect key="frame" x="61" y="83" width="42" height="21"/>
                                                     <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
@@ -52,6 +51,8 @@
                                             <constraints>
                                                 <constraint firstItem="7iu-W8-gqU" firstAttribute="top" secondItem="C42-GK-lvu" secondAttribute="top" constant="5" id="HNG-YB-4YH"/>
                                                 <constraint firstItem="7iu-W8-gqU" firstAttribute="centerX" secondItem="C42-GK-lvu" secondAttribute="centerX" id="X1t-cT-nv1"/>
+                                                <constraint firstItem="nYJ-Qn-vVW" firstAttribute="top" secondItem="7iu-W8-gqU" secondAttribute="bottom" constant="8" id="Lb1-Tp-q8A"/>
+                                                <constraint firstItem="nYJ-Qn-vVW" firstAttribute="centerX" secondItem="C42-GK-lvu" secondAttribute="centerX" id="Lb2-Cx-q8B"/>
                                             </constraints>
                                         </collectionViewCellContentView>
                                         <connections>
@@ -72,6 +73,9 @@
                         </constraints>
                     </view>
                     <navigationItem key="navigationItem" id="2ys-K1-vcM"/>
+                    <connections>
+                        <outlet property="collectionView" destination="w5E-W2-nGe" id="Cvo-Ut-k3P"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
