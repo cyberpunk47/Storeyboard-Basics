@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="iK2-ZW-eqh">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <scene sceneID="NLY-7y-eKJ">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="iK2-ZW-eqh" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="LJX-gu-cAe">
+                        <rect key="frame" x="0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="FWC-EP-yYn" kind="relationship" relationship="rootViewController" id="y3Y-j1-ivh"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="oKf-8r-x5s" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="0" y="0"/>
+        </scene>
+        <scene sceneID="KI7-hD-5rg">
+            <objects>
+                <viewController id="FWC-EP-yYn" customClass="ViewController" customModule="FeedbackSurvey" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="WXa-SC-rUZ">
+                        <rect key="frame" x="0" y="0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="bPI-a8-4yR">
+                                <rect key="frame" x="20" y="127" width="353" height="228"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Customer Feedback Survey" textAlignment="center" numberOfLines="0" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nBU-bH-oWC">
+                                        <rect key="frame" x="0" y="0" width="353" height="31"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="26"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Tell us about your visit" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8FJ-ow-oRo">
+                                        <rect key="frame" x="0" y="43" width="353" height="19"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Customer Name" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="WD8-s7-bA1">
+                                        <rect key="frame" x="0" y="74" width="353" height="40"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="40" id="G79-BG-16Q"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                        <textInputTraits key="textInputTraits"/>
+                                    </textField>
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Customer Phone Number" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="6J7-Pg-lOU">
+                                        <rect key="frame" x="0" y="126" width="353" height="40"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="40" id="mts-L4-F28"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                        <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
+                                    </textField>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="3sh-Vv-5UT">
+                                        <rect key="frame" x="0" y="178" width="353" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="GzL-2c-EpV"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Start Survey"/>
+                                        <connections>
+                                            <action selector="startSurvey:" destination="FWC-EP-yYn" eventType="touchUpInside" id="ZzA-Ql-xJ4"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="oL8-g5-ubb"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="bPI-a8-4yR" firstAttribute="top" secondItem="oL8-g5-ubb" secondAttribute="top" constant="24" id="SXR-Vx-fCQ"/>
+                            <constraint firstItem="bPI-a8-4yR" firstAttribute="leading" secondItem="oL8-g5-ubb" secondAttribute="leading" constant="20" id="GgX-kH-1zx"/>
+                            <constraint firstItem="oL8-g5-ubb" firstAttribute="trailing" secondItem="bPI-a8-4yR" secondAttribute="trailing" constant="20" id="FUb-Ec-tT2"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Feedback" id="D6r-QJ-M9U"/>
+                    <connections>
+                        <outlet property="nameTextField" destination="WD8-s7-bA1" id="NLL-zP-kkG"/>
+                        <outlet property="phoneTextField" destination="6J7-Pg-lOU" id="oaX-mI-63J"/>
+                        <segue destination="gFb-51-yBM" kind="show" identifier="toSurvey" id="ozG-w8-2Kw"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Yc0-sa-NQa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="500" y="0"/>
+        </scene>
+        <scene sceneID="fAh-04-Ycm">
+            <objects>
+                <viewController id="gFb-51-yBM" customClass="SurveyVC" customModule="FeedbackSurvey" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="ayY-20-948">
+                        <rect key="frame" x="0" y="0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="18" translatesAutoresizingMaskIntoConstraints="NO" id="B8d-E3-xKJ">
+                                <rect key="frame" x="20" y="115" width="353" height="480"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="6" translatesAutoresizingMaskIntoConstraints="NO" id="waI-IN-YNv">
+                                        <rect key="frame" x="0" y="0" width="353" height="58"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Question 1" textAlignment="natural" numberOfLines="0" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DMb-Zo-OlJ">
+                                                <rect key="frame" x="0" y="0" width="353" height="20"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="Ll3-fZ-JZ2">
+                                                <rect key="frame" x="0" y="26" width="353" height="32"/>
+                                                <segments>
+                                                    <segment title="Poor"/>
+                                                    <segment title="Fair"/>
+                                                    <segment title="Good"/>
+                                                    <segment title="Excellent"/>
+                                                </segments>
+                                            </segmentedControl>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="6" translatesAutoresizingMaskIntoConstraints="NO" id="07q-c1-8Re">
+                                        <rect key="frame" x="0" y="0" width="353" height="58"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Question 2" textAlignment="natural" numberOfLines="0" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="f3b-Ca-WWr">
+                                                <rect key="frame" x="0" y="0" width="353" height="20"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="prh-ZN-lws">
+                                                <rect key="frame" x="0" y="26" width="353" height="32"/>
+                                                <segments>
+                                                    <segment title="Poor"/>
+                                                    <segment title="Fair"/>
+                                                    <segment title="Good"/>
+                                                    <segment title="Excellent"/>
+                                                </segments>
+                                            </segmentedControl>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="6" translatesAutoresizingMaskIntoConstraints="NO" id="ekk-qH-8kQ">
+                                        <rect key="frame" x="0" y="0" width="353" height="58"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Question 3" textAlignment="natural" numberOfLines="0" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="rPT-sD-SuF">
+                                                <rect key="frame" x="0" y="0" width="353" height="20"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="Ehb-ty-vAY">
+                                                <rect key="frame" x="0" y="26" width="353" height="32"/>
+                                                <segments>
+                                                    <segment title="Poor"/>
+                                                    <segment title="Fair"/>
+                                                    <segment title="Good"/>
+                                                    <segment title="Excellent"/>
+                                                </segments>
+                                            </segmentedControl>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="6" translatesAutoresizingMaskIntoConstraints="NO" id="mqg-q5-UGn">
+                                        <rect key="frame" x="0" y="0" width="353" height="58"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Question 4" textAlignment="natural" numberOfLines="0" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9MB-0b-obz">
+                                                <rect key="frame" x="0" y="0" width="353" height="20"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="jcU-9k-CTG">
+                                                <rect key="frame" x="0" y="26" width="353" height="32"/>
+                                                <segments>
+                                                    <segment title="Poor"/>
+                                                    <segment title="Fair"/>
+                                                    <segment title="Good"/>
+                                                    <segment title="Excellent"/>
+                                                </segments>
+                                            </segmentedControl>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="6" translatesAutoresizingMaskIntoConstraints="NO" id="RBI-1o-OZS">
+                                        <rect key="frame" x="0" y="0" width="353" height="58"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Question 5" textAlignment="natural" numberOfLines="0" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HCo-HP-bzR">
+                                                <rect key="frame" x="0" y="0" width="353" height="20"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="KZu-QO-BdV">
+                                                <rect key="frame" x="0" y="26" width="353" height="32"/>
+                                                <segments>
+                                                    <segment title="Poor"/>
+                                                    <segment title="Fair"/>
+                                                    <segment title="Good"/>
+                                                    <segment title="Excellent"/>
+                                                </segments>
+                                            </segmentedControl>
+                                        </subviews>
+                                    </stackView>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="m8G-AF-0wA">
+                                        <rect key="frame" x="0" y="0" width="353" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="ti9-n4-dte"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Submit Survey"/>
+                                        <connections>
+                                            <action selector="submitSurvey:" destination="gFb-51-yBM" eventType="touchUpInside" id="2et-68-tVk"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="VGZ-iH-XJn"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="B8d-E3-xKJ" firstAttribute="top" secondItem="VGZ-iH-XJn" secondAttribute="top" constant="16" id="AKq-ia-J42"/>
+                            <constraint firstItem="B8d-E3-xKJ" firstAttribute="leading" secondItem="VGZ-iH-XJn" secondAttribute="leading" constant="20" id="cL0-n9-5KD"/>
+                            <constraint firstItem="VGZ-iH-XJn" firstAttribute="trailing" secondItem="B8d-E3-xKJ" secondAttribute="trailing" constant="20" id="k03-3X-TNG"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Survey" id="8MX-9T-4Fi"/>
+                    <connections>
+                        <outlet property="q1Label" destination="DMb-Zo-OlJ" id="cym-wg-nKR"/>
+                        <outlet property="q1Segment" destination="Ll3-fZ-JZ2" id="5BL-mF-g8Q"/>
+                        <outlet property="q2Label" destination="f3b-Ca-WWr" id="ysG-Fb-uN3"/>
+                        <outlet property="q2Segment" destination="prh-ZN-lws" id="z5s-bk-m2u"/>
+                        <outlet property="q3Label" destination="rPT-sD-SuF" id="ZKY-iv-Bnr"/>
+                        <outlet property="q3Segment" destination="Ehb-ty-vAY" id="Rg1-y7-Jw6"/>
+                        <outlet property="q4Label" destination="9MB-0b-obz" id="41R-IF-XIp"/>
+                        <outlet property="q4Segment" destination="jcU-9k-CTG" id="eUc-fi-kk6"/>
+                        <outlet property="q5Label" destination="HCo-HP-bzR" id="Inr-Wv-MG1"/>
+                        <outlet property="q5Segment" destination="KZu-QO-BdV" id="qxv-vh-sp3"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="pYL-Ak-hCk" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1000" y="0"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

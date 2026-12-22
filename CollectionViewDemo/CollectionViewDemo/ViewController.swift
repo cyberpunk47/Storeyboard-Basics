@@ -7,7 +7,7 @@
 
 import UIKit
 
-class ViewController: UIViewController, UICollectionViewDataSource {
+class ViewController: UIViewController, UICollectionViewDataSource, uicollectionViewDelegate {
 
     @IBOutlet weak var collectionView: UICollectionView!
 
@@ -29,7 +29,6 @@ class ViewController: UIViewController, UICollectionViewDataSource {
     ]
     
     func collectionView(_ collectionView: UICollectionView, numberOfItemsInSection section: Int) -> Int {
-        print("Apps.count =", Apps.count)
         return Apps.count
     }
     func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {

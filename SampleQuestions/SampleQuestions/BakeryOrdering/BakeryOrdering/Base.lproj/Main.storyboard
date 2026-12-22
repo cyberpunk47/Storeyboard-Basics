@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="938-2d-ffx">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <scene sceneID="cYp-jc-aw8">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="938-2d-ffx" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="U6b-xq-i07">
+                        <rect key="frame" x="0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="1kV-ZQ-2tq" kind="relationship" relationship="rootViewController" id="kVl-HS-ayL"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="NOV-Vh-svF" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="0" y="0"/>
+        </scene>
+        <scene sceneID="btC-JX-MVc">
+            <objects>
+                <viewController id="1kV-ZQ-2tq" customClass="ViewController" customModule="BakeryOrdering" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="MnM-cL-RkB">
+                        <rect key="frame" x="0" y="0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="I7C-Gr-5c3">
+                                <rect key="frame" x="0" y="103" width="393" height="583"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="ItemCell" textLabel="x7R-N4-eY0" detailTextLabel="vUa-60-mVg" style="IBUITableViewCellStyleSubtitle" id="ZT1-GJ-HGP">
+                                        <rect key="frame" x="0" y="50" width="393" height="56"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="ZT1-GJ-HGP" id="NLA-tU-nFG">
+                                            <rect key="frame" x="0" y="0" width="363" height="56"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="x7R-N4-eY0">
+                                                    <rect key="frame" x="20" y="8" width="33" height="20.5"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                                <label opaque="NO" multipleTouchEnabled="YES" contentMode="left" insetsLayoutMarginsFromSafeArea="NO" text="Subtitle" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="vUa-60-mVg">
+                                                    <rect key="frame" x="20" y="31" width="44" height="14.5"/>
+                                                    <autoresizingMask key="autoresizingMask"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="bxD-7u-6yB">
+                                <rect key="frame" x="20" y="698" width="353" height="103"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Quantity: 1" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="54H-kJ-lpo">
+                                        <rect key="frame" x="0" y="0" width="353" height="21"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <slider opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="1" minValue="1" maxValue="10" translatesAutoresizingMaskIntoConstraints="NO" id="blu-li-GGx">
+                                        <rect key="frame" x="-2" y="33" width="357" height="31"/>
+                                        <connections>
+                                            <action selector="quantityChanged:" destination="1kV-ZQ-2tq" eventType="valueChanged" id="VH6-6W-xYL"/>
+                                        </connections>
+                                    </slider>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Total: ₹0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GRJ-l5-CYA">
+                                        <rect key="frame" x="0" y="76" width="353" height="27"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="22"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="OzZ-U3-G8x"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="I7C-Gr-5c3" firstAttribute="top" secondItem="OzZ-U3-G8x" secondAttribute="top" id="wx2-9C-k9W"/>
+                            <constraint firstItem="I7C-Gr-5c3" firstAttribute="leading" secondItem="MnM-cL-RkB" secondAttribute="leading" id="zTV-DP-HpF"/>
+                            <constraint firstItem="MnM-cL-RkB" firstAttribute="trailing" secondItem="I7C-Gr-5c3" secondAttribute="trailing" id="r7F-GG-1Yw"/>
+                            <constraint firstItem="bxD-7u-6yB" firstAttribute="top" secondItem="I7C-Gr-5c3" secondAttribute="bottom" constant="12" id="Q4D-55-DwK"/>
+                            <constraint firstItem="bxD-7u-6yB" firstAttribute="leading" secondItem="OzZ-U3-G8x" secondAttribute="leading" constant="20" id="U6J-UD-FQo"/>
+                            <constraint firstItem="OzZ-U3-G8x" firstAttribute="trailing" secondItem="bxD-7u-6yB" secondAttribute="trailing" constant="20" id="8u0-S1-k46"/>
+                            <constraint firstItem="OzZ-U3-G8x" firstAttribute="bottom" secondItem="bxD-7u-6yB" secondAttribute="bottom" constant="12" id="NrX-6E-tt9"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Bakery Orders" id="Rbf-h9-ebc"/>
+                    <connections>
+                        <outlet property="tableView" destination="I7C-Gr-5c3" id="dKP-dr-LoR"/>
+                        <outlet property="quantityLabel" destination="54H-kJ-lpo" id="46g-WH-i2r"/>
+                        <outlet property="totalLabel" destination="GRJ-l5-CYA" id="p0n-84-dB5"/>
+                        <outlet property="quantitySlider" destination="blu-li-GGx" id="TWc-dx-xlp"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="5qW-z3-NTj" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="500" y="0"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
