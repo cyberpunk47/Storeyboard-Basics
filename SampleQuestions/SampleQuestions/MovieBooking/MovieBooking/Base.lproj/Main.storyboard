@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="NqV-wY-S81">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <scene sceneID="33S-Cx-9vH">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="NqV-wY-S81" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="PRZ-ww-rPw">
+                        <rect key="frame" x="0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="VP7-Hb-1DX" kind="relationship" relationship="rootViewController" id="V81-Aw-71l"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="jHk-m1-x72" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="0" y="0"/>
+        </scene>
+        <scene sceneID="EsS-fU-QUA">
+            <objects>
+                <viewController id="VP7-Hb-1DX" customClass="ViewController" customModule="MovieBooking" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="E3p-yI-gKp">
+                        <rect key="frame" x="0" y="0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="Xyk-WZ-eiN">
+                                <rect key="frame" x="0" y="103" width="393" height="715"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="16" minimumInteritemSpacing="16" id="ESu-lE-ETl">
+                                    <size key="itemSize" width="160" height="180"/>
+                                    <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                    <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                    <inset key="sectionInset" minX="16" minY="16" maxX="16" maxY="16"/>
+                                </collectionViewFlowLayout>
+                                <cells>
+                                    <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="MovieCell" id="dq8-b8-Vw2" customClass="MovieCell" customModule="MovieBooking" customModuleProvider="target">
+                                        <rect key="frame" x="16" y="16" width="160" height="180"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="zbJ-YA-xyL">
+                                            <rect key="frame" x="0" y="0" width="160" height="180"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="9mI-4R-Onl">
+                                                    <rect key="frame" x="8" y="16" width="144" height="138"/>
+                                                    <subviews>
+                                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="NCi-ia-3an">
+                                                            <rect key="frame" x="0" y="0" width="144" height="110"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="height" constant="110" id="1aC-cT-lN9"/>
+                                                            </constraints>
+                                                        </imageView>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Movie" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Xn9-k3-ksu">
+                                                            <rect key="frame" x="0" y="118" width="144" height="20"/>
+                                                            <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                            <nil key="textColor"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                    </subviews>
+                                                </stackView>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="9mI-4R-Onl" firstAttribute="leading" secondItem="zbJ-YA-xyL" secondAttribute="leading" constant="8" id="9mh-Wp-708"/>
+                                                <constraint firstItem="zbJ-YA-xyL" firstAttribute="trailing" secondItem="9mI-4R-Onl" secondAttribute="trailing" constant="8" id="DwG-w5-HqX"/>
+                                                <constraint firstItem="9mI-4R-Onl" firstAttribute="centerY" secondItem="zbJ-YA-xyL" secondAttribute="centerY" id="DgL-VX-Zx3"/>
+                                            </constraints>
+                                        </collectionViewCellContentView>
+                                        <size key="customSize" width="160" height="180"/>
+                                        <connections>
+                                            <outlet property="movieImage" destination="NCi-ia-3an" id="scB-8f-nvG"/>
+                                            <outlet property="movieName" destination="Xn9-k3-ksu" id="Nx6-jv-r7S"/>
+                                        </connections>
+                                    </collectionViewCell>
+                                </cells>
+                            </collectionView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="aUn-Ar-l63"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Xyk-WZ-eiN" firstAttribute="top" secondItem="aUn-Ar-l63" secondAttribute="top" id="89S-m9-95y"/>
+                            <constraint firstItem="Xyk-WZ-eiN" firstAttribute="leading" secondItem="aUn-Ar-l63" secondAttribute="leading" id="tbx-Ak-7jq"/>
+                            <constraint firstItem="aUn-Ar-l63" firstAttribute="trailing" secondItem="Xyk-WZ-eiN" secondAttribute="trailing" id="evt-0M-LaM"/>
+                            <constraint firstItem="aUn-Ar-l63" firstAttribute="bottom" secondItem="Xyk-WZ-eiN" secondAttribute="bottom" id="RTv-et-w0t"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Movies" id="Udf-MI-7zc"/>
+                    <connections>
+                        <outlet property="collectionView" destination="Xyk-WZ-eiN" id="Ift-Ru-tlZ"/>
+                        <segue destination="8pP-d5-khx" kind="show" identifier="toBooking" id="fOj-US-tEk"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="kNX-7L-HQ7" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="500" y="0"/>
+        </scene>
+        <scene sceneID="AtN-JX-3Or">
+            <objects>
+                <viewController id="8pP-d5-khx" customClass="BookingVC" customModule="MovieBooking" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="pVM-w0-qDP">
+                        <rect key="frame" x="0" y="0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="v1n-iU-K8i">
+                                <rect key="frame" x="20" y="127" width="353" height="236"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Booking Confirmed" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="O5Y-Ag-kBx">
+                                        <rect key="frame" x="0" y="0" width="353" height="34"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="28"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="jd2-As-jD7">
+                                        <rect key="frame" x="0" y="46" width="353" height="120"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="120" id="jhy-0I-9lO"/>
+                                        </constraints>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Movie:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="N2k-HD-9FS">
+                                        <rect key="frame" x="0" y="178" width="353" height="24"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Show:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="UuE-rs-Ez5">
+                                        <rect key="frame" x="0" y="214" width="353" height="22"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="18"/>
+                                        <color key="textColor" systemColor="secondaryLabelColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Ajd-6O-cZF"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="v1n-iU-K8i" firstAttribute="top" secondItem="Ajd-6O-cZF" secondAttribute="top" constant="24" id="7F3-vl-fFr"/>
+                            <constraint firstItem="v1n-iU-K8i" firstAttribute="leading" secondItem="Ajd-6O-cZF" secondAttribute="leading" constant="20" id="GYJ-3G-xeY"/>
+                            <constraint firstItem="Ajd-6O-cZF" firstAttribute="trailing" secondItem="v1n-iU-K8i" secondAttribute="trailing" constant="20" id="YXw-SL-QcW"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Booking" id="quQ-rD-s0G"/>
+                    <connections>
+                        <outlet property="movieImage" destination="jd2-As-jD7" id="txJ-TQ-r1F"/>
+                        <outlet property="nameLabel" destination="N2k-HD-9FS" id="qXS-Ts-98v"/>
+                        <outlet property="timeLabel" destination="UuE-rs-Ez5" id="PlL-2a-EJX"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ubm-kL-CNP" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1000" y="0"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

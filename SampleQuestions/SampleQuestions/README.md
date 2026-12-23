@@ -23,6 +23,11 @@ slider, switch, alert. Koi WebKit / Stepper / image / code validation nahi.
 - Slider 1-50 → distanceLabel
 - rates = ["Standard": 12, "Premium": 20] → Calculate → fareLabel
 
+## Q5 MovieBooking (2 screens)  - collection view practice
+- Collection View: 4 movies (name + SF Symbol image + show time) in MovieCell
+- Movie tap -> selectedRow save -> alert "Confirm Booking" (Cancel / Book)
+- Book -> performSegue("toBooking") -> BookingVC me image, name, show time
+
 ## Storyboard naam
 | Project | Outlets | Actions | Segue / Cell |
 |---|---|---|---|
@@ -30,3 +35,4 @@ slider, switch, alert. Koi WebKit / Stepper / image / code validation nahi.
 | BakeryOrdering | tableView, quantityLabel, totalLabel, quantitySlider | quantityChanged (UISlider) | ItemCell (Subtitle) |
 | TravelGuide | categorySegment, tableView · titleLabel, locationLabel, descLabel | categoryChanged | toDetail · PlaceCell (Subtitle) |
 | CabFareEstimator | rideLabel, distanceLabel, distanceSlider, fareLabel | rideChanged, distanceChanged, calculateFare | — |
+| MovieBooking | collectionView · cell: movieImage, movieName · movieImage, nameLabel, timeLabel | — | toBooking · cell MovieCell (class MovieCell, Estimate Size None) |
